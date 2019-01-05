@@ -6,7 +6,7 @@ _Time_
 * **Rafael** `rafa2005adriano@gmail.com`
 * **Alessandro** `alessandro.alesilva@gmail.com`
 * **Bruno** `santos.brun93@gmail.com`
-* **Philipp** `philipp.schwambach01@latam.com`
+* **Philipp** `philipp.schwambach01@`
 * **Cássio** `cassiowt@gmail.com`
 
 
